@@ -10,7 +10,7 @@
   },
   "particle_settings": {
     "particles": true,
-    "rain_splash": true,
+    "rain_splash": false,
     "block_break": true,
     "block_breaking": true,
     "other": {}
