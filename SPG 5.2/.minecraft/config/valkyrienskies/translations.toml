@@ -1,0 +1,13 @@
+# Community translations from valkyrienskies.org, for the mods that take part.
+#
+# While this is on, mods with downloads on get approved translations in your language
+# from valkyrienskies.org. The game sends plain file requests only: no identifiers and
+# no telemetry. The translations sit above the mods' own text and below your resource packs.
+#
+# Set it to false to turn this off. A modpack can turn it off with the JVM argument
+# -Dvalkyrienskies.translations.enabled=false
+enabled = true
+
+# Each installed mod is listed below. Change true or false, then restart the game.
+[mods]
+vs_eureka = true  # VS Eureka Mod

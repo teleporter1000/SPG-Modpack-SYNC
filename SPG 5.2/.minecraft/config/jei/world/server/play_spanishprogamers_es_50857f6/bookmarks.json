@@ -1,0 +1,11 @@
+[
+  {"version":1},
+  {"type":"item_stack","value":"{Count:1b,id:\"minecraft:enchanted_book\",tag:{StoredEnchantments:[{id:\"minecraft:thorns\",lvl:1s}]}}"},
+  {"type":"item_stack","value":"{Count:1b,id:\"minecraft:emerald\"}"},
+  {"type":"item_stack","value":"{Count:1b,id:\"minecraft:stick\"}"},
+  {"type":"item_stack","value":"{Count:1b,id:\"minecraft:dirt\"}"},
+  {"type":"item_stack","value":"{Count:1b,id:\"minecraft:mutton\"}"},
+  {"type":"item_stack","value":"{Count:1b,id:\"irons_spellbooks:scroll\",tag:{\"irons_spellbooks:spell_container\":{data:[{id:\"irons_spellbooks:heat_surge\",index:0,level:2,locked:1b}],maxSpells:1,mustEquip:0b,spellWheel:0b}}}"},
+  {"type":"item_stack","value":"{Count:1b,id:\"minecraft:cobblestone\"}"},
+  {"type":"item_stack","value":"{Count:1b,id:\"minecraft:iron_ingot\"}"}
+]
